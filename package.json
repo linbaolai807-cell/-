@@ -1,0 +1,26 @@
+{
+  "name": "auto-backlink-tool",
+  "version": "1.0.0",
+  "description": "自动外链提交工具 - 批量提交产品到目录站",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "backlink",
+    "seo",
+    "automation",
+    "directory"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "playwright": "^1.58.2",
+    "uuid": "^13.0.0"
+  }
+}

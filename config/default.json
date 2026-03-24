@@ -1,0 +1,50 @@
+{
+  "server": {
+    "port": 3700,
+    "password": "admin123"
+  },
+  "ai": {
+    "provider": "evolink",
+    "baseUrl": "https://api.evolink.ai/v1",
+    "apiKey": "sk-sIWgAA1fAHDrgr3eXen3ngJqxlD4ce2pPLQeueHMvECXiGmS",
+    "model": "gpt-5.4",
+    "maxTokens": 2000,
+    "temperature": 0.7
+  },
+  "email": {
+    "address": "",
+    "appPassword": "",
+    "imapHost": "imap.gmail.com",
+    "imapPort": 993
+  },
+  "proxy": {
+    "enabled": false,
+    "type": "http",
+    "host": "127.0.0.1",
+    "port": 7890
+  },
+  "submission": {
+    "minInterval": 30,
+    "maxInterval": 120,
+    "maxPerHour": 30,
+    "maxPerDay": 100,
+    "typingDelayMin": 50,
+    "typingDelayMax": 150,
+    "clickDelayMin": 500,
+    "clickDelayMax": 2000
+  },
+  "browser": {
+    "headless": false
+  },
+  "captcha": {
+    "enabled": true,
+    "provider": "capsolver",
+    "apiKey": "CAP-F0A93D2FF8AE0259A1A2C305685678100FA7EF2770E648F4DF9CB4094988A655",
+    "timeout": 120000
+  },
+  "registration": {
+    "username": "linbaolai",
+    "password": "qwerty12345",
+    "email": "linbaolai807@gmail.com"
+  }
+}
